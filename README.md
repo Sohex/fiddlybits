@@ -45,3 +45,10 @@ consulted by absolute path and never copied.
 | `tools/gate/` | the per-commit gate, which runs the whole suite through the machine's scheduler |
 | `notes/findings/` | dated measurements with their evidence |
 | `bd` | what to do; every issue cites a finding, decision or requirement |
+
+## License
+
+Fiddlybits software, including code examples in the documentation, is licensed
+under [MPL-2.0](LICENSES/MPL-2.0.txt). Original documentation and findings are
+licensed under [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt). The [license notice](LICENSE)
+covers earlier revisions and excludes third-party material.

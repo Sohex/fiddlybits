@@ -1,0 +1,33 @@
+Fiddlybits
+Copyright (c) 2026 Conor Futro
+
+Conor Futro grants the licenses below for original Fiddlybits material
+in this repository, including every earlier revision in its Git history.
+This grant includes material since removed or replaced and applies only
+to rights Conor Futro holds.
+
+Software (MPL-2.0)
+
+The software includes source code, tests, benchmarks, tools, scripts,
+configuration files, and code examples embedded in documentation.
+The following notice applies to each of these files and examples.
+
+  This Source Code Form is subject to the terms of the Mozilla Public
+  License, v. 2.0. If a copy of the MPL was not distributed with this
+  file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+See LICENSES/MPL-2.0.txt for the full terms.
+
+Documentation (CC-BY-SA-4.0)
+
+The original documentation, including the README, design decisions,
+requirements, plans, findings, and illustrations, is licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International License.
+The software terms above apply to embedded code examples.
+
+See LICENSES/CC-BY-SA-4.0.txt for the full terms.
+
+Third-party material
+
+Third-party material, including dependencies, datasets, and excerpts
+from other works, retains its own terms and is excluded from this grant.
